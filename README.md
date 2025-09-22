@@ -1,4 +1,4 @@
-# Simple Task Manager
+#### Simple Task Manager
 
 A beginner-friendly task management application built for Git workflow training.
 
